@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAPIO 키보드 커스터마이징</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/font.css">
+    <link rel="stylesheet" href="./css/style_1.css">
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+<body>
+    <div id="wrap">
+        <header id="header">
+            <div class="inner">
+                <h1 class="logo">
+                    <a href="./index.html" target="_blank" aria-label="TAPIO 메인페이지">
+                        <img src="./submenu/sub_logo.png" alt="로고이미지">
+                    </a>
+                </h1>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#">제품소개</a></li>
+                        <li><a href="#" aria-current="page">커스터마이징</a></li>
+                        <li><a href="#">가이드</a></li>
+                        <li><a href="#">고객지원</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main id="container">
+            <div class="inner">
+                <section id="cont_1">
+                    <article class="custom_title">
+                        <span>CUSTOMIZING</span>
+                        <h2>키보드 <em>커스터마이징</em></h2>
+                        <p>원하는 키캡 컬러로 나만의 TAPIO 키보드를 만들어보세요.</p>
+                    </article>
+                    <article class="custom_option">
+                        <div class="keycap">
+                            <h3>
+                                <img src="./submenu/icon_palette.png" alt="팔레트이미지">
+                                <span>키캡 색상 선택</span>
+                            </h3>
+                            <ul>
+                                <li><a href="#"><img src="./submenu/keycap_cream.png" alt="cream"></a></li>
+                                <li><a href="#"><img src="./submenu/keycap_rose_pink.png" alt="pink"></a></li>
+                                <li><a href="#"><img src="./submenu/keycap_lavender.png" alt="lavender"></a></li>
+                                <li><a href="#"><img src="./submenu/keycap_sage_green.png" alt="sage_green"></a></li>
+                            </ul>
+                        </div>
+                        <div class="change_type">
+                            <h3>
+                                <img src="./submenu/icon_settings.png" alt="톱니바퀴이미지">
+                                <span>변경 방식</span>
+                            </h3>
+                            <ul>
+                                <li><label>
+                                        <input type="radio" name="change_mode" value="point" checked>
+                                        <span>포인트 키캡 일괄 변경</span>
+                                    </label>
+                                </li>
+                                <li><label>
+                                        <input type="radio" name="change_mode" value="single">
+                                        <span>키캡 개별 변경</span>
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                </section>
+                <section id="cont_2" aria-label="키보드 미리보기">
+                    <article class="keyboard">
+                        <!-- 키보드 본체는 고정, 각각의 button 이미지가 변경 -->
+                        <img class="keyboard_body" src="./submenu/keyborad_bg.png" alt="키보드배경">
+                        <button type="button" class="key point" data-key="00" data-color="cream" aria-label="Esc">
+                            <img src="./submenu/_cream/Group.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="01" data-color="cream" aria-label="F1">
+                            <img src="./submenu/_cream/Group-1.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="02" data-color="cream" aria-label="F2">
+                            <img src="./submenu/_cream/Group-2.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="03" data-color="cream" aria-label="F3">
+                            <img src="./submenu/_cream/Group-3.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="04" data-color="cream" aria-label="F4">
+                            <img src="./submenu/_cream/Group-4.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="05" data-color="cream" aria-label="F5">
+                            <img src="./submenu/_cream/Group-5.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="06" data-color="cream" aria-label="F6">
+                            <img src="./submenu/_cream/Group-6.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="07" data-color="cream" aria-label="F7">
+                            <img src="./submenu/_cream/Group-7.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="08" data-color="cream" aria-label="F8">
+                            <img src="./submenu/_cream/Group-8.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="09" data-color="cream" aria-label="F9">
+                            <img src="./submenu/_cream/Group-9.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="10" data-color="cream" aria-label="F10">
+                            <img src="./submenu/_cream/Group-10.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="11" data-color="cream" aria-label="F11">
+                            <img src="./submenu/_cream/Group-11.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="12" data-color="cream" aria-label="F12">
+                            <img src="./submenu/_cream/Group-12.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="13" data-color="cream" aria-label="PrtSc">
+                            <img src="./submenu/_cream/Group-13.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="14" data-color="cream" aria-label="~">
+                            <img src="./submenu/_cream/Group-28.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="15" data-color="cream" aria-label="1">
+                            <img src="./submenu/_cream/Group-29.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="16" data-color="cream" aria-label="2">
+                            <img src="./submenu/_cream/Group-30.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="17" data-color="cream" aria-label="3">
+                            <img src="./submenu/_cream/Group-31.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="18" data-color="cream" aria-label="4">
+                            <img src="./submenu/_cream/Group-32.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="19" data-color="cream" aria-label="5">
+                            <img src="./submenu/_cream/Group-33.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="20" data-color="cream" aria-label="6">
+                            <img src="./submenu/_cream/Group-34.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="21" data-color="cream" aria-label="7">
+                            <img src="./submenu/_cream/Group-35.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="22" data-color="cream" aria-label="8">
+                            <img src="./submenu/_cream/Group-36.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="23" data-color="cream" aria-label="9">
+                            <img src="./submenu/_cream/Group-37.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="24" data-color="cream" aria-label="0">
+                            <img src="./submenu/_cream/Group-38.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="25" data-color="cream" aria-label="-">
+                            <img src="./submenu/_cream/Group-39.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="26" data-color="cream" aria-label="=">
+                            <img src="./submenu/_cream/Group-40.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="27" data-color="cream" aria-label="Backspace">
+                            <img src="./submenu/_cream/Group-41.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="42" data-color="cream" aria-label="Tab">
+                            <img src="./submenu/_cream/Group-42.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="43" data-color="cream" aria-label="Q">
+                            <img src="./submenu/_cream/Group-43.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="44" data-color="cream" aria-label="W">
+                            <img src="./submenu/_cream/Group-44.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="45" data-color="cream" aria-label="E">
+                            <img src="./submenu/_cream/Group-45.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="46" data-color="cream" aria-label="R">
+                            <img src="./submenu/_cream/Group-46.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="47" data-color="cream" aria-label="T">
+                            <img src="./submenu/_cream/Group-47.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="48" data-color="cream" aria-label="Y">
+                            <img src="./submenu/_cream/Group-48.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="49" data-color="cream" aria-label="U">
+                            <img src="./submenu/_cream/Group-49.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="50" data-color="cream" aria-label="I">
+                            <img src="./submenu/_cream/Group-50.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="51" data-color="cream" aria-label="O">
+                            <img src="./submenu/_cream/Group-51.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="52" data-color="cream" aria-label="P">
+                            <img src="./submenu/_cream/Group-52.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="53" data-color="cream" aria-label="[">
+                            <img src="./submenu/_cream/Group-53.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="54" data-color="cream" aria-label="]">
+                            <img src="./submenu/_cream/Group-54.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="55" data-color="cream" aria-label="\">
+                            <img src="./submenu/_cream/Group-55.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="56" data-color="cream" aria-label="Caps Lock">
+                            <img src="./submenu/_cream/Group-56.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="57" data-color="cream" aria-label="A">
+                            <img src="./submenu/_cream/Group-57.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="58" data-color="cream" aria-label="S">
+                            <img src="./submenu/_cream/Group-58.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="59" data-color="cream" aria-label="D">
+                            <img src="./submenu/_cream/Group-59.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="60" data-color="cream" aria-label="F">
+                            <img src="./submenu/_cream/Group-60.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="61" data-color="cream" aria-label="G">
+                            <img src="./submenu/_cream/Group-61.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="62" data-color="cream" aria-label="H">
+                            <img src="./submenu/_cream/Group-62.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="63" data-color="cream" aria-label="J">
+                            <img src="./submenu/_cream/Group-63.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="64" data-color="cream" aria-label="K">
+                            <img src="./submenu/_cream/Group-64.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="65" data-color="cream" aria-label="L">
+                            <img src="./submenu/_cream/Group-65.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="66" data-color="cream" aria-label=";">
+                            <img src="./submenu/_cream/Group-66.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="67" data-color="cream" aria-label="&#x27;">
+                            <img src="./submenu/_cream/Group-67.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="68" data-color="cream" aria-label="Enter">
+                            <img src="./submenu/_cream/Group-68.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="69" data-color="cream" aria-label="Shift">
+                            <img src="./submenu/_cream/Group-69.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="70" data-color="cream" aria-label="Z">
+                            <img src="./submenu/_cream/Group-70.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="71" data-color="cream" aria-label="X">
+                            <img src="./submenu/_cream/Group-71.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="72" data-color="cream" aria-label="C">
+                            <img src="./submenu/_cream/Group-72.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="73" data-color="cream" aria-label="V">
+                            <img src="./submenu/_cream/Group-73.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="74" data-color="cream" aria-label="B">
+                            <img src="./submenu/_cream/Group-74.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="75" data-color="cream" aria-label="N">
+                            <img src="./submenu/_cream/Group-75.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="76" data-color="cream" aria-label="M">
+                            <img src="./submenu/_cream/Group-76.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="77" data-color="cream" aria-label=",">
+                            <img src="./submenu/_cream/Group-77.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="78" data-color="cream" aria-label=".">
+                            <img src="./submenu/_cream/Group-78.png" alt="">
+                        </button>
+                        <button type="button" class="key" data-key="79" data-color="cream" aria-label="/">
+                            <img src="./submenu/_cream/Group-79.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="80" data-color="cream" aria-label="Shift">
+                            <img src="./submenu/_cream/Group-80.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="81" data-color="cream" aria-label="↑">
+                            <img src="./submenu/_cream/Group-81.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="82" data-color="cream" aria-label="Ctrl">
+                            <img src="./submenu/_cream/Group-82.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="83" data-color="cream" aria-label="Win">
+                            <img src="./submenu/_cream/Group-83.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="84" data-color="cream" aria-label="Alt">
+                            <img src="./submenu/_cream/Group-84.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="85" data-color="cream" aria-label="Space">
+                            <img src="./submenu/_cream/Group-85.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="86" data-color="cream" aria-label="Alt">
+                            <img src="./submenu/_cream/Group-86.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="87" data-color="cream" aria-label="Fn">
+                            <img src="./submenu/_cream/Group-87.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="88" data-color="cream" aria-label="Ctrl">
+                            <img src="./submenu/_cream/Group-88.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="89" data-color="cream" aria-label="←">
+                            <img src="./submenu/_cream/Group-89.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="90" data-color="cream" aria-label="↓">
+                            <img src="./submenu/_cream/Group-90.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="91" data-color="cream" aria-label="→">
+                            <img src="./submenu/_cream/Group-91.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="92" data-color="cream" aria-label="Home">
+                            <img src="./submenu/_cream/Group 3.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="93" data-color="cream" aria-label="PgUp">
+                            <img src="./submenu/_cream/Group 2.png" alt="">
+                        </button>
+                        <button type="button" class="key point" data-key="94" data-color="cream" aria-label="PgDn">
+                            <img src="./submenu/_cream/Group 1.png" alt="">
+                        </button>
+                    </article>
+                </section>
+                <section id="cont_3">
+                    <p class="status" aria-live="polite">
+                        색상을 선택하면 포인트 키캡이 변경됩니다.
+                    </p>
+                    <div class="custom_btn">
+                        <button type="button" class="reset_btn">
+                            <img src="./submenu/reset_button.png" alt="초기화">
+                        </button>
+                        <button type="button" class="save_btn">
+                            <img src="./submenu/save_design_button.png" alt="내 디자인 저장하기">
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <!-- 키캡 컬러 변경 / 초기화 / 저장 -->
+    <script>
+        $(function () {
+
+            let color = "cream";
+            // ㄴ 현재 선택한 키캡 색상
+
+            let mode = "point";
+            // ㄴ point : 포인트 일괄 변경
+            // ㄴ single : 키캡 개별 변경
+
+            let keys = $("#cont_2 > .keyboard > .key");
+            let colors = $("#cont_1 .keycap > ul > li > a");
+            let status = $("#cont_3 > .status");
+            let changeMode = $("#cont_1 .change_type > ul > li > label > input");
+
+
+            /* ==============================
+            색상별 이미지 폴더
+            ============================== */
+
+            let folders = {
+                cream: "./submenu/_cream/",
+                lavender: "./submenu/_lavender/",
+                pink: "./submenu/_pink/",
+                sage: "./submenu/_sage_green/"
+            };
+
+
+            /* ==============================
+            상단 키캡 색상 초기 설정
+            ============================== */
+
+            colors.each(function () {
+
+                let name = $(this).children("img").attr("alt");
+                // ㄴ 이미지의 alt 값을 가져오기
+
+                if (name === "sage_green") {
+                    name = "sage";
+                }
+
+                $(this).attr("data-color", name);
+                // ㄴ a 태그에 색상 정보 추가
+
+            });
+
+            colors.removeClass("active").attr("aria-pressed", "false");
+
+            colors.filter('[data-color="cream"]')
+                .addClass("active")
+                .attr("aria-pressed", "true");
+            // ㄴ 처음에는 크림색 키캡에 체크 이미지 표시
+
+
+            /* ==============================
+            키캡 이미지 변경 함수
+            ============================== */
+
+            function changeKey(target, selectedColor) {
+
+                let key = Number(target.attr("data-key"));
+                // ㄴ 선택한 키캡의 번호 가져오기
+
+                let fileName;
+
+
+                // ESC 키
+                if (key === 0) {
+                    fileName = "Group.png";
+                }
+
+                // 숫자열 키캡
+                else if (key >= 14 && key <= 27) {
+                    fileName = "Group-" + (key + 14) + ".png";
+                }
+
+                // 오른쪽 Home, PgUp, PgDn 키
+                else if (key >= 92 && key <= 94) {
+
+                    let sideKeys = {
+                        cream: [3, 2, 1],
+                        pink: [6, 7, 8],
+                        lavender: [10, 11, 12],
+                        sage: [14, 15, 16]
+                    };
+
+                    fileName = "Group "
+                        + sideKeys[selectedColor][key - 92] + ".png";
+
+                }
+
+                // 나머지 일반 키캡
+                else {
+                    fileName = "Group-" + key + ".png";
+                }
+
+
+                // 크림색을 제외한 이미지 파일명 앞부분
+                if (selectedColor !== "cream") {
+                    fileName = "속성 1=" + fileName;
+                }
+
+
+                target.children("img").attr(
+                    "src", folders[selectedColor] + fileName
+                );
+                // ㄴ 선택한 색상의 이미지 경로로 변경
+
+                target.attr("data-color", selectedColor);
+                // ㄴ 현재 키캡에 적용된 색상 저장
+
+            }
+
+
+            /* ==============================
+            포인트 키캡 일괄 변경 함수
+            ============================== */
+
+            function changePoints() {
+
+                keys.filter(".point").each(function () {
+                    changeKey($(this), color);
+                });
+
+                // ㄴ point 클래스가 있는 키캡만 색상 변경
+
+            }
+
+
+            /* ==============================
+            상단 키캡 색상 선택
+            ============================== */
+
+            colors.click(function (e) {
+
+                e.preventDefault();
+                // ㄴ a 태그의 # 주소로 이동하는 것을 방지
+
+                color = $(this).attr("data-color");
+                // ㄴ 사용자가 선택한 색상 가져오기
+
+                colors.removeClass("active")
+                    .attr("aria-pressed", "false");
+                // ㄴ 기존 키캡의 체크 이미지 제거
+
+                $(this).addClass("active")
+                    .attr("aria-pressed", "true");
+                // ㄴ 클릭한 키캡에 체크 이미지 표시
+
+
+                if (mode === "point") {
+
+                    changePoints();
+
+                    status.text("포인트 키캡 색상이 변경되었습니다.");
+
+                } else {
+
+                    status.text("변경하고 싶은 키를 클릭하세요.");
+
+                }
+
+            });
+
+
+            /* ==============================
+            변경 방식 선택
+            ============================== */
+
+            changeMode.change(function () {
+
+                mode = $(this).val();
+                // ㄴ 선택한 radio 버튼의 value 값 가져오기
+
+                if (mode === "single") {
+
+                    status.text("색상 선택 후 원하는 키를 클릭하세요.");
+
+                } else {
+
+                    status.text("색상을 선택하면 포인트 키캡이 변경됩니다.");
+
+                }
+
+            });
+
+
+            /* ==============================
+            키캡 개별 변경
+            ============================== */
+
+            keys.click(function () {
+
+                if (mode === "single") {
+
+                    changeKey($(this), color);
+                    // ㄴ 클릭한 키캡만 색상 변경
+
+                    status.text(
+                        $(this).attr("aria-label") + " 키가 변경되었습니다."
+                    );
+
+                } else {
+
+                    changePoints();
+                    // ㄴ 포인트 키캡 일괄 변경
+
+                    status.text("포인트 키캡 색상이 변경되었습니다.");
+
+                }
+
+            });
+
+
+            /* ==============================
+            초기화 버튼
+            ============================== */
+
+            $("#cont_3 > .custom_btn > .reset_btn").click(function () {
+
+                color = "cream";
+                mode = "point";
+                // ㄴ 기본 색상 및 변경 방식으로 초기화
+
+
+                keys.each(function () {
+                    changeKey($(this), color);
+                });
+                // ㄴ 모든 키캡을 크림색으로 변경
+
+
+                colors.removeClass("active")
+                    .attr("aria-pressed", "false");
+                // ㄴ 모든 체크 이미지 제거
+
+                colors.filter('[data-color="cream"]')
+                    .addClass("active")
+                    .attr("aria-pressed", "true");
+                // ㄴ 크림색 키캡에 체크 이미지 표시
+
+
+                changeMode.filter('[value="point"]')
+                    .prop("checked", true);
+                // ㄴ 포인트 키캡 일괄 변경 선택
+
+
+                status.text("초기 상태로 되돌렸습니다.");
+
+            });
+
+
+            /* ==============================
+            내 디자인 저장하기
+            ============================== */
+
+            $("#cont_3 > .custom_btn > .save_btn").click(async function () {
+
+                let board = $("#cont_2 > .keyboard")[0];
+
+                let body = $(board).children(".keyboard_body")[0];
+
+                let canvas = document.createElement("canvas");
+                // ㄴ 이미지 합성을 위한 canvas 생성
+
+                canvas.width = 739 * 2;
+                canvas.height = 332 * 2;
+                // ㄴ 원본 크기의 2배 해상도로 저장
+
+                let ctx = canvas.getContext("2d");
+
+                let rect = board.getBoundingClientRect();
+                // ㄴ 키보드 본체의 위치 및 크기 가져오기
+
+
+                /* 각각의 키캡 이미지 위치 및 크기 */
+
+                let layers = keys.toArray().map(function (key) {
+
+                    let r = key.getBoundingClientRect();
+
+                    return {
+                        src: $(key).children("img")[0].src,
+
+                        x: (r.left - rect.left)
+                            / rect.width * canvas.width,
+
+                        y: (r.top - rect.top)
+                            / rect.height * canvas.height,
+
+                        w: r.width
+                            / rect.width * canvas.width,
+
+                        h: r.height
+                            / rect.height * canvas.height
+                    };
+
+                });
+
+
+                try {
+
+                    await body.decode();
+
+                    ctx.drawImage(
+                        body, 0, 0, canvas.width, canvas.height
+                    );
+                    // ㄴ 키보드 본체 이미지 그리기
+
+
+                    let images = await Promise.all(
+
+                        layers.map(async function (layer) {
+
+                            let img = new Image();
+
+                            img.src = layer.src;
+
+                            await img.decode();
+
+                            return img;
+
+                        })
+
+                    );
+                    // ㄴ 현재 적용된 모든 키캡 이미지 불러오기
+
+
+                    layers.forEach(function (layer, i) {
+
+                        ctx.drawImage(
+                            images[i],
+                            layer.x,
+                            layer.y,
+                            layer.w,
+                            layer.h
+                        );
+
+                    });
+                    // ㄴ 키보드 본체 위에 키캡 이미지 합성
+
+
+                    canvas.toBlob(function (blob) {
+
+                        if (!blob) {
+                            status.text("이미지를 저장할 수 없습니다.");
+                            return;
+                        }
+
+                        let url = URL.createObjectURL(blob);
+
+                        let link = document.createElement("a");
+
+                        link.href = url;
+
+                        link.download = "TAPIO-keyboard.png";
+
+                        link.click();
+                        // ㄴ PNG 이미지 다운로드 실행
+
+                        setTimeout(function () {
+                            URL.revokeObjectURL(url);
+                        }, 1000);
+
+                        status.text("키보드 PNG 저장을 요청했습니다.");
+
+                    }, "image/png");
+
+
+                } catch (e) {
+
+                    status.text(
+                        "저장할 수 없습니다. VS Code Live Server에서 실행해 주세요."
+                    );
+
+                }
+
+            });
+
+        });
+    </script>
+</body>
+</html>

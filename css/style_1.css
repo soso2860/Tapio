@@ -1,0 +1,605 @@
+@charset "utf-8";
+
+/* ==============================
+   전체 페이지
+============================== */
+
+html, body{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body{
+    background: #262626;
+}
+
+#wrap{
+    width: 1080px;
+    max-width: 100%;
+    min-height: 720px;
+    margin: 30px auto;
+    background: url(../submenu/sub_bg.png) no-repeat center / cover;
+    color: #333;
+
+    user-select: none;
+    /* ㄴ 마우스로 드래그할 때 글자 및 이미지 선택 방지 */
+}
+
+#wrap .inner{
+    margin: 0 30px;
+}
+
+/* ==============================
+   header
+============================== */
+
+#header{
+    height: 100px;
+    background: #fceef2;
+    box-shadow: 0 2px 10px #c562821a;
+    position: relative;
+    z-index: 1;
+}
+
+#header > .inner{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* logo */
+#header .logo{
+    width: 190px;
+    flex-shrink: 0;
+}
+#header .logo > a{
+    display: block;
+}
+
+#header .logo > a > img{
+    width: 100%;
+    height: auto;
+}
+
+/* nav */
+
+#header .nav > ul{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#header .nav > ul > li > a{
+    display: block;
+    padding: 10px 17px;
+    border-radius: 30px;
+    color: #333;
+    font: 500 16px/1.2 sans-serif;
+    white-space: nowrap;
+}
+
+#header .nav > ul > li > a.active,
+#header .nav > ul > li > a:hover{
+    background: #fbd4e2;
+    color: #f82c7c;
+}
+
+/* ==============================
+   container
+============================== */
+
+#container{
+    min-height: 620px;
+}
+
+#container > .inner{
+    padding: 12px 0 24px;
+}
+
+/* ==============================
+   cont_1
+============================== */
+
+#cont_1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* custom_title */
+
+#cont_1 > .custom_title{
+    flex: 1;
+    min-width: 0;
+    padding-left: 12px;
+}
+
+#cont_1 .custom_title > span{
+    display: inline-block;
+    padding: 5px 22px;
+    border: 2px solid #f7a9c2;
+    border-radius: 25px;
+    color: #f82c7c;
+    font: 600 20px/1.1 sans-serif;
+}
+
+#cont_1 .custom_title > h2{
+    margin: 9px 0 6px;
+    font: 800 47px/1.15 sans-serif;
+    letter-spacing: -2.5px;
+    white-space: nowrap;
+}
+
+#cont_1 .custom_title > h2 > em{
+    color: #f82c7c;
+}
+
+#cont_1 .custom_title > p{
+    font: 600 16px/1.5 sans-serif;
+    letter-spacing: -0.5px;
+}
+
+/* ==============================
+   custom_option
+============================== */
+
+#cont_1 > .custom_option{
+    width: 535px;
+    flex-shrink: 0;
+    min-height: 142px;
+    padding: 11px;
+
+    border: 2px solid #fff;
+    border-radius: 22px;
+    background: #fbe1ebd9;
+    box-shadow: 0 3px 8px #bf718c40;
+
+    display: flex;
+    gap: 9px;
+}
+
+/* keycap */
+
+#cont_1 .keycap{
+    flex: 1;
+    min-width: 0;
+}
+
+#cont_1 .keycap > h3,
+#cont_1 .change_type > h3{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+    font: 700 16px/1.25 sans-serif;
+}
+
+/* 팔레트 및 톱니바퀴 아이콘 */
+#cont_1 .keycap > h3 > img,
+#cont_1 .change_type > h3 > img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+#cont_1 .change_type > h3 > img{
+    width: 19px;
+    height: 19px;
+}
+
+#cont_1 .keycap > ul{
+    display: flex;
+    gap: 5px;
+}
+
+#cont_1 .keycap > ul > li{
+    flex: 1;
+    min-width: 0;
+}
+
+/* 키캡 색상 선택 : HTML의 a > img 구조 */
+#cont_1 .keycap > ul > li > a{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: 100%;
+    height: 86px;
+    padding: 3px;
+    background: #fff7f8;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    color: #333;
+    font: 600 10px/1.15 sans-serif;
+    text-align: center;
+    cursor: pointer;
+}
+
+#cont_1 .keycap > ul > li > a > img{
+    width: 48px;
+    max-width: 100%;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* 색상 이름 : 이미지에 글자가 없을 때 표시 */
+#cont_1 .keycap > ul > li > a::before{
+    order: 1;
+    white-space: pre-line;
+}
+
+#cont_1 .keycap > ul > li:nth-child(1) > a::before{
+    content: "크림\A (Cream)";
+}
+#cont_1 .keycap > ul > li:nth-child(2) > a::before{
+    content: "로즈핑크\A (Rose Pink)";
+}
+#cont_1 .keycap > ul > li:nth-child(3) > a::before{
+    content: "라벤더\A (Lavender)";
+}
+#cont_1 .keycap > ul > li:nth-child(4) > a::before{
+    content: "세이지그린\A (Sage Green)";
+}
+
+/* 색상 선택 및 마우스 효과 */
+#cont_1 .keycap > ul > li > a:hover,
+#cont_1 .keycap > ul > li > a.active{
+    border-color: #f82c7c;
+    background: #fff0f5;
+}
+
+/* 선택한 색상 체크 표시 */
+#cont_1 .keycap > ul > li > a.active::after{
+    content: "";
+    position: absolute;
+    right: -6px;
+    top: -8px;
+    width: 24px;
+    height: 24px;
+    background: url(../submenu/icon_check.png) no-repeat center / contain;
+}
+
+/* ==============================
+   change_type
+============================== */
+
+#cont_1 .change_type{
+    width: 159px;
+    flex-shrink: 0;
+    border-left: 1px solid #efb4c9;
+    padding-left: 8px;
+}
+
+#cont_1 .change_type > h3{
+    font-size: 13px;
+}
+
+#cont_1 .change_type > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+#cont_1 .change_type > ul > li > label{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+
+    min-height: 33px;
+    padding: 3px;
+
+    border: 1px solid #fff;
+    border-radius: 20px;
+    background: #fff8;
+
+    font: 600 10px/1.2 sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* 라디오 버튼 */
+
+#cont_1 .change_type > ul > li > label > input{
+    accent-color: #f82c7c;
+    cursor: pointer;
+}
+
+/* 라디오 버튼 선택 시 글자색 변경 */
+
+#cont_1 .change_type > ul > li > label > input:checked + span{
+    color: #f82c7c;
+}
+
+/* ==============================
+   cont_2 : 키보드 영역
+============================== */
+
+#cont_2{
+    margin-top: 20px;
+}
+
+#cont_2 > .keyboard{
+    position: relative;
+    width: 810px;
+    max-width: 100%;
+    aspect-ratio: 739 / 332;
+    margin: 0 auto;
+}
+
+/* 개별 키캡 버튼 */
+
+#cont_2 > .keyboard > .key{
+    position: absolute;
+    display: block;
+
+    background: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 키보드 본체 및 개별 키캡 이미지 공통 */
+#cont_2 > .keyboard > .keyboard_body,
+#cont_2 > .keyboard > .key > img{
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    -webkit-user-drag: none;
+}
+
+/* 키캡 마우스 효과 */
+
+#cont_2 > .keyboard > .key:hover{
+    outline: 2px solid #f82c7c;
+    outline-offset: -1px;
+    z-index: 2;
+}
+
+/* 키보드 포커스 효과 */
+
+#cont_2 > .keyboard > .key:focus-visible{
+    outline: 3px solid #b31659;
+    outline-offset: 0;
+    z-index: 2;
+}
+
+/* ==============================
+   cont_3 : 하단 버튼 영역
+============================== */
+
+#cont_3{
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* 안내 문구 */
+#cont_3 > .status{
+    color: #86576a;
+    font: 500 13px/1.3 sans-serif;
+}
+
+/* 버튼 전체 영역 */
+#cont_3 > .custom_btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 버튼 공통 설정 */
+#cont_3 > .custom_btn > button{
+    background: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* 초기화 버튼 */
+#cont_3 .custom_btn > .reset_btn{
+    width: 100px;
+}
+
+/* 내 디자인 저장하기 버튼 */
+#cont_3 .custom_btn > .save_btn{
+    width: 200px;
+}
+
+/* 버튼 이미지 공통 설정 */
+#cont_3 .custom_btn > button > img{
+    width: 100%;
+    height: auto;
+}
+
+/* 마우스를 올렸을 때 */
+#cont_3 .custom_btn > button:hover{
+    transform: translateY(-3px);
+}
+
+/* 버튼을 클릭했을 때 */
+#cont_3 .custom_btn > button:active{
+    transform: scale(0.95);
+}
+
+/* ==============================
+   개별 키캡 위치 및 크기
+============================== */
+
+/*
+left   : 키캡의 가로 위치
+top    : 키캡의 세로 위치
+width  : 키캡의 가로 크기
+height : 키캡의 세로 크기
+
+키보드 본체를 기준으로 각각 배치
+*/
+
+/* 키캡 공통 크기: 다른 크기의 키는 아래에서 개별 지정 */
+#cont_2 > .keyboard > .key[data-key]{
+    width: 5.277402%;
+    height: 12.951807%;
+}
+
+/* 01. 첫 번째 줄 : Esc ~ PrtSc */
+#cont_2 > .keyboard > .key:is(
+    [data-key="00"], [data-key="01"], [data-key="02"], [data-key="03"],
+    [data-key="04"], [data-key="05"], [data-key="06"], [data-key="07"],
+    [data-key="08"], [data-key="09"], [data-key="10"], [data-key="11"],
+    [data-key="12"], [data-key="13"]
+){
+    top: 8.734940%;
+    width: 5.412720%;
+}
+
+#cont_2 > .keyboard > .key[data-key="00"]{ left: 4.330176%; }
+#cont_2 > .keyboard > .key[data-key="01"]{ left: 10.013532%; }
+#cont_2 > .keyboard > .key[data-key="02"]{ left: 15.696888%; }
+#cont_2 > .keyboard > .key[data-key="03"]{ left: 21.244926%; }
+#cont_2 > .keyboard > .key[data-key="04"]{ left: 26.928281%; }
+#cont_2 > .keyboard > .key[data-key="05"]{ left: 32.476319%; }
+#cont_2 > .keyboard > .key[data-key="06"]{ left: 38.159675%; }
+#cont_2 > .keyboard > .key[data-key="07"]{ left: 43.707713%; }
+#cont_2 > .keyboard > .key[data-key="08"]{ left: 49.391069%; }
+#cont_2 > .keyboard > .key[data-key="09"]{ left: 54.939107%; }
+#cont_2 > .keyboard > .key[data-key="10"]{ left: 60.622463%; }
+#cont_2 > .keyboard > .key[data-key="11"]{ left: 66.170501%; }
+#cont_2 > .keyboard > .key[data-key="12"]{ left: 71.853857%; }
+#cont_2 > .keyboard > .key[data-key="13"]{ left: 77.401894%; width: 6.359946%; }
+
+/* 02. 두 번째 줄 : 숫자 및 Backspace */
+#cont_2 > .keyboard > .key:is(
+    [data-key="14"], [data-key="15"], [data-key="16"], [data-key="17"],
+    [data-key="18"], [data-key="19"], [data-key="20"], [data-key="21"],
+    [data-key="22"], [data-key="23"], [data-key="24"], [data-key="25"],
+    [data-key="26"], [data-key="27"]
+){
+    top: 23.493976%;
+    width: 5.412720%;
+}
+
+#cont_2 > .keyboard > .key[data-key="14"]{ left: 4.330176%; }
+#cont_2 > .keyboard > .key[data-key="15"]{ left: 10.013532%; }
+#cont_2 > .keyboard > .key[data-key="16"]{ left: 15.696888%; }
+#cont_2 > .keyboard > .key[data-key="17"]{ left: 21.244926%; }
+#cont_2 > .keyboard > .key[data-key="18"]{ left: 26.928281%; }
+#cont_2 > .keyboard > .key[data-key="19"]{ left: 32.476319%; }
+#cont_2 > .keyboard > .key[data-key="20"]{ left: 38.159675%; }
+#cont_2 > .keyboard > .key[data-key="21"]{ left: 43.707713%; }
+#cont_2 > .keyboard > .key[data-key="22"]{ left: 49.391069%; }
+#cont_2 > .keyboard > .key[data-key="23"]{ left: 54.939107%; }
+#cont_2 > .keyboard > .key[data-key="24"]{ left: 60.622463%; }
+#cont_2 > .keyboard > .key[data-key="25"]{ left: 66.170501%; }
+#cont_2 > .keyboard > .key[data-key="26"]{ left: 71.853857%; }
+#cont_2 > .keyboard > .key[data-key="27"]{ left: 77.401894%; width: 10.825440%; }
+
+/* 03. 세 번째 줄 : Tab, QWERTY */
+#cont_2 > .keyboard > .key:is(
+    [data-key="42"], [data-key="43"], [data-key="44"], [data-key="45"],
+    [data-key="46"], [data-key="47"], [data-key="48"], [data-key="49"],
+    [data-key="50"], [data-key="51"], [data-key="52"], [data-key="53"],
+    [data-key="54"], [data-key="55"]
+){
+    top: 37.048193%;
+}
+
+#cont_2 > .keyboard > .key[data-key="42"]{ left: 4.330176%; width: 8.254398%; }
+#cont_2 > .keyboard > .key[data-key="43"]{ left: 12.990528%; }
+#cont_2 > .keyboard > .key[data-key="44"]{ left: 18.538566%; }
+#cont_2 > .keyboard > .key[data-key="45"]{ left: 24.221922%; }
+#cont_2 > .keyboard > .key[data-key="46"]{ left: 29.769959%; }
+#cont_2 > .keyboard > .key[data-key="47"]{ left: 35.453315%; }
+#cont_2 > .keyboard > .key[data-key="48"]{ left: 41.001353%; }
+#cont_2 > .keyboard > .key[data-key="49"]{ left: 46.684709%; }
+#cont_2 > .keyboard > .key[data-key="50"]{ left: 52.232747%; }
+#cont_2 > .keyboard > .key[data-key="51"]{ left: 57.916103%; }
+#cont_2 > .keyboard > .key[data-key="52"]{ left: 63.464141%; }
+#cont_2 > .keyboard > .key[data-key="53"]{ left: 69.012179%; }
+#cont_2 > .keyboard > .key[data-key="54"]{ left: 74.695535%; }
+#cont_2 > .keyboard > .key[data-key="55"]{ left: 80.108254%; width: 8.119080%; }
+
+/* 04. 네 번째 줄 : Caps Lock, ASDF, Enter */
+#cont_2 > .keyboard > .key:is(
+    [data-key="56"], [data-key="57"], [data-key="58"], [data-key="59"],
+    [data-key="60"], [data-key="61"], [data-key="62"], [data-key="63"],
+    [data-key="64"], [data-key="65"], [data-key="66"], [data-key="67"],
+    [data-key="68"]
+){
+    top: 50.602410%;
+    height: 12.650602%;
+}
+
+#cont_2 > .keyboard > .key[data-key="56"]{ left: 4.330176%; width: 10.013532%; }
+#cont_2 > .keyboard > .key[data-key="57"]{ left: 14.749662%; }
+#cont_2 > .keyboard > .key[data-key="58"]{ left: 20.297700%; }
+#cont_2 > .keyboard > .key[data-key="59"]{ left: 25.845737%; }
+#cont_2 > .keyboard > .key[data-key="60"]{ left: 31.529093%; }
+#cont_2 > .keyboard > .key[data-key="61"]{ left: 37.077131%; }
+#cont_2 > .keyboard > .key[data-key="62"]{ left: 42.625169%; }
+#cont_2 > .keyboard > .key[data-key="63"]{ left: 48.308525%; }
+#cont_2 > .keyboard > .key[data-key="64"]{ left: 53.856563%; }
+#cont_2 > .keyboard > .key[data-key="65"]{ left: 59.404601%; }
+#cont_2 > .keyboard > .key[data-key="66"]{ left: 64.952639%; }
+#cont_2 > .keyboard > .key[data-key="67"]{ left: 70.500677%; }
+#cont_2 > .keyboard > .key[data-key="68"]{ left: 76.048714%; width: 12.178620%; }
+
+/* 05. 다섯 번째 줄 : Shift, ZXCV */
+#cont_2 > .keyboard > .key:is(
+    [data-key="69"], [data-key="70"], [data-key="71"], [data-key="72"],
+    [data-key="73"], [data-key="74"], [data-key="75"], [data-key="76"],
+    [data-key="77"], [data-key="78"], [data-key="79"], [data-key="80"],
+    [data-key="81"]
+){
+    top: 64.156627%;
+    height: 12.349398%;
+}
+
+#cont_2 > .keyboard > .key[data-key="69"]{ left: 4.330176%; width: 12.178620%; }
+#cont_2 > .keyboard > .key[data-key="70"]{ left: 16.779432%; }
+#cont_2 > .keyboard > .key[data-key="71"]{ left: 22.462788%; }
+#cont_2 > .keyboard > .key[data-key="72"]{ left: 28.010825%; }
+#cont_2 > .keyboard > .key[data-key="73"]{ left: 33.694181%; }
+#cont_2 > .keyboard > .key[data-key="74"]{ left: 39.242219%; }
+#cont_2 > .keyboard > .key[data-key="75"]{ left: 44.790257%; }
+#cont_2 > .keyboard > .key[data-key="76"]{ left: 50.473613%; }
+#cont_2 > .keyboard > .key[data-key="77"]{ left: 56.021651%; }
+#cont_2 > .keyboard > .key[data-key="78"]{ left: 61.569689%; }
+#cont_2 > .keyboard > .key[data-key="79"]{ left: 67.117727%; }
+#cont_2 > .keyboard > .key[data-key="80"]{ left: 72.665765%; width: 9.878214%; }
+#cont_2 > .keyboard > .key[data-key="81"]{ left: 82.814614%; width: 5.412720%; }
+
+/* 06. 여섯 번째 줄 : Ctrl, Alt, Space, 방향키 */
+#cont_2 > .keyboard > .key:is(
+    [data-key="82"], [data-key="83"], [data-key="84"], [data-key="85"],
+    [data-key="86"], [data-key="87"], [data-key="88"], [data-key="89"],
+    [data-key="90"], [data-key="91"]
+){
+    top: 77.409639%;
+    height: 12.650602%;
+}
+
+#cont_2 > .keyboard > .key[data-key="82"]{ left: 4.330176%; width: 6.901218%; }
+#cont_2 > .keyboard > .key[data-key="83"]{ left: 11.637348%; width: 6.359946%; }
+#cont_2 > .keyboard > .key[data-key="84"]{ left: 18.267930%; width: 6.359946%; }
+#cont_2 > .keyboard > .key[data-key="85"]{ left: 25.169147%; width: 32.882273%; }
+#cont_2 > .keyboard > .key[data-key="86"]{ left: 58.322057%; }
+#cont_2 > .keyboard > .key[data-key="87"]{ left: 64.005413%; }
+#cont_2 > .keyboard > .key[data-key="88"]{ left: 69.553451%; }
+#cont_2 > .keyboard > .key[data-key="89"]{ left: 77.131258%; }
+#cont_2 > .keyboard > .key[data-key="90"]{ left: 82.679296%; }
+#cont_2 > .keyboard > .key[data-key="91"]{ left: 88.227334%; }
+
+/* 07. 오른쪽 키캡 : Home, PgUp, PgDn */
+#cont_2 > .keyboard > .key[data-key="92"],
+#cont_2 > .keyboard > .key[data-key="93"],
+#cont_2 > .keyboard > .key[data-key="94"]{
+    left: 90.527740%;
+    width: 6.089310%;
+    height: 12.650602%;
+}
+#cont_2 > .keyboard > .key[data-key="92"]{ top: 23.493976%; }
+#cont_2 > .keyboard > .key[data-key="93"]{ top: 37.048193%; }
+#cont_2 > .keyboard > .key[data-key="94"]{ top: 50.301205%; }

@@ -1,0 +1,751 @@
+@charset "utf-8";
+@import url(./font.css);
+
+#wrap{
+    width: 1440px;
+    height: 1770px;
+    margin: 0 auto;
+    background-color: #FFF5F8;
+}
+#container{}
+.inner{
+    margin: 0 90px;
+}
+
+#header{
+    position: relative;
+    z-index: 110;
+    padding: 10px;
+}
+#header .logo{
+    width: 180px;
+    height: 70px;
+    float: left;
+}
+#header .logo > a{}
+#header .logo > a > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#header .nav{
+    float: left;
+    margin-left: 40px;
+    position: relative;
+}
+#header .nav > ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#header .nav > ul > li{
+    margin: 10px;
+    position: relative;
+}
+#header .nav > ul > li > a{
+    display: block;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: #C56282;
+    border-radius: 30px;
+    white-space: nowrap; /* 줄바꿈 없이 한 줄 유지 */
+    transition: 0.3s;
+}
+#header .nav > ul > li:nth-of-type(3){
+    margin: -10px;
+}
+
+/* 마우스를 올렸을 때 */
+#header .nav > ul > li > a:hover{
+    background-color: #FCE1EB;
+    color: #FF2675;
+}
+
+#header .submenu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    z-index: 100;
+}
+#header .submenu > li{}
+#header .submenu > li > a{
+    display: block;
+    padding: 9px 0;
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: 500;
+    color: #795461;
+    white-space: nowrap;
+    transition: 0.3s;
+    text-align: center;
+}
+/* 숨기기 */
+#header .submenu,
+#header .nav > .submenu_bg{
+    display: none;
+}
+/* 나타내기 */
+#header .nav.active .submenu,
+#header .nav.active .submenu_bg{
+    display: block;
+}
+
+/* 서브메뉴 마우스 효과 */
+#header .nav .submenu > li > a:hover{
+    color: #FF2675;
+}
+
+#header .util{
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#header .util > a{
+    display: block;
+    margin: -6px;
+}
+#header .util > a > img{
+    display: block;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+#header .nav > .submenu_bg{
+    position: absolute;
+    top: calc(100% - 5px);
+    left: 0;
+    width: 100%;
+    height: 170px;
+    background-color: #FFF9FB;
+    border: 1px solid #E4B2C4;
+    border-radius: 0 0 20px 20px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+/* banner */
+#banner{
+    position: relative;
+}
+#banner > .banner_text{
+    position: absolute;
+    top: 25%;
+    left: 5%;
+}
+
+#banner .phrase{}
+#banner .phrase > div{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+#banner .phrase > .desc01{}
+#banner .phrase > .desc01 > span{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 500;
+}
+#banner .phrase > .desc01 > span > em{
+    color: #f97a9f;
+}
+
+#banner .phrase > .desc02{}
+#banner .phrase > .desc02 > span{
+    font-size: 60px;
+    font-weight: 600;
+    display: flex;
+}
+
+#banner .phrase > .desc03{}
+#banner .phrase > .desc03 > span{
+    display: flex;
+}
+
+/* main_images */
+#banner > .main_images{}
+#banner > .main_images > .bubble{
+    position: absolute;
+    top: 90px;
+    right: 100px;
+    z-index: 1;
+}
+#banner > .main_images > .bubble > a{}
+#banner > .main_images > .bubble > a > img{
+    width: 220px;
+    height: 105px;
+    object-fit: cover;
+}
+
+#banner > .main_images > .Keyborad{
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
+#banner > .main_images > .Keyborad > img{
+    width: 970px;
+    height: 500px;
+    object-fit: cover;
+}
+
+#banner > .main_images > .background{}
+#banner > .main_images > .background > img{
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+}
+
+/* link */
+
+#link{
+    margin: 32px 0px;
+}
+#link ul{
+    width: 100%;
+    height: 104px;
+    background-color: #fdf5f4;
+    border-radius: 50px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#link .link_bg > li{
+    padding: 20px 4%;
+    position: relative;
+}
+#link .link_bg > li::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 25%;
+    right: 0;
+    width: 1px;
+    height: 70px;
+    background-color: #ff92b3;
+}
+#link .link_bg > li:last-child::after{
+    display: none;
+}
+#link .link_bg > li > a{}
+#link .link_bg > li > a > img{
+    width: 100px;
+    height: 60px;
+    object-fit: contain;
+}
+#link .link_bg > li > a > span{
+    width: 100%;
+    text-align: center;
+}
+
+#link .link_bg > li > a > img,
+#link .link_bg > li > a > span{
+    display: block;
+}
+
+#contents{
+    overflow: hidden;
+}
+
+/* cont_1 */
+#cont_1{
+    float: left;
+    width: 580px;
+    height: 430px;
+    background-color: #fdf4f4;
+    border-radius: 30px; 
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+}
+#cont_1 > .custom_title{
+    padding: 25px;
+}
+#cont_1 > .custom_title > .cont01{}
+
+#cont_1 .cont01{}
+#cont_1 .cont01 > span{
+    display: block;
+    color: #f8317f;
+    letter-spacing: 5px;
+    font: 500 18px "Fredoka", sans-serif;
+    margin-bottom: 5px;
+}
+
+#cont_1 .cont02{}
+#cont_1 .cont02 > span{
+    display: flex;
+    font: bold 36px sans-serif;
+}
+#cont_1 .cont02 > span:last-child{
+    color: #f82c7c;
+    margin-top: -7px;
+}
+
+#cont_1 .cont03{}
+#cont_1 .cont03 > span{
+    display: flex;
+    color: #333;
+    font: 400 18px sans-serif;
+    margin-top: 5px;    
+}
+#cont_1 .cont03 > span:last-child{
+    margin-top: -3px;
+}
+
+#cont_1 .custom_step{}
+#cont_1 .custom_step > ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#cont_1 .custom_step > ul > li{
+    width: 110px;
+    height: 180px;
+    background-color: #fdf6f6;
+    border-radius: 30px;
+    margin: 10px 20px;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+#cont_1 .custom_step > ul > li::before,
+#cont_1 .custom_step > ul > li::after{
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: #f82c7c;
+}
+#cont_1 .custom_step > ul > li::before{top: 63px; right: -23px; transform: rotate(-45deg);}
+#cont_1 .custom_step > ul > li::after{top: 80px; right: -23px; transform: rotate(45deg);}
+
+#cont_1 .custom_step > ul > li:last-child::before,
+#cont_1 .custom_step > ul > li:last-child::after{display: none;}
+
+#cont_1 .custom_step > ul > li > img{
+    width: 90px;
+    height: 60px;
+    object-fit: contain;
+}
+#cont_1 .custom_step .cont_01_text{
+    color: #333;
+}
+#cont_1 .custom_step .cont_01_text > .bold{
+    font: bold 18px sans-serif;
+}
+#cont_1 .custom_step .cont_01_text > span{
+    font: 500 11px sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* cont_2 */
+#cont_2{
+    width: 660px;
+    height: 410px;
+    float: right;
+    margin: 10px;
+
+    background-color: #FDF7F7;
+    border: solid #F8DCE3;
+    border-width: 18px 3px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    position: relative;
+}
+#cont_2 > .left{
+    float: left; 
+    width: 55%;
+    height: 100%;
+    padding: 10px;
+}
+#cont_2 > .right{
+    float: right; 
+    width: 45%;
+    height: 100%;
+    padding: 10px;
+}
+
+#cont_2 > .window_bar{
+    position: absolute;
+    top: -14px;
+    left: 8px;
+    display: flex;
+    gap: 5px;
+}
+#cont_2 > .window_bar > span{
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: #FF91B5;
+    border-radius: 50%;
+}
+
+#cont_2 .preview_keyboard{
+    width: 100%;
+    height: 270px;
+    position: relative;
+}
+#cont_2 .preview_keyboard > span:nth-of-type(1){
+    color: #ff92b3;
+    font: bold 30px "Fredoka", sans-serif;
+}
+#cont_2 .preview_keyboard > span:nth-of-type(2){
+    color: #333;
+    font: bold 24px sans-serif;
+    margin-left: 7px;
+}
+
+#cont_2 .preview_keyboard > img{
+    position: absolute;
+    left: 0;
+    bottom: 25px;
+    width: 100%;
+    z-index: 1;
+}
+#cont_2 .preview_keyboard > .keyboard_bg{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 110px;
+    background-color: #fbdfe5;
+    border-radius: 10px;
+}
+.custom_btn{}
+.custom_btn > a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 350px;
+    height: 45px;
+    margin: 30px 0px;
+    border-radius: 30px;
+    border: 2px solid #fff;
+    background-color: #f82c7c;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+}
+.custom_btn > a > img{
+    width: 25px;
+    height: 25px;
+    margin: 10px;
+    object-fit: cover;
+}
+.custom_btn > a > span{
+    display: block;
+    color: #fff;
+    font-size: 18px;
+}
+
+
+#cont_2 .custom_option{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#cont_2 .custom_option > article{
+    width: 100%;
+    height: 108px;
+    background-color: #fdf4f4;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+    padding: 10px;
+    border-radius: 15px;
+}
+#cont_2 .custom_option > article > h3{
+    color: #f82c7c;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 7px;
+}
+
+#cont_2 .model{}
+#cont_2 .model > .model_name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    height: 50px;
+    padding: 0 12px;
+
+    color: #f82c7c;
+    border: 1px solid #f82c7c;
+    border-radius: 30px;
+}
+#cont_2 .model > .model_name > span{
+    font-size: 19px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#cont_2 .keycap{}
+#cont_2 .keycap > ul,
+#cont_2 .switch > ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+#cont_2 .keycap > ul > li,
+#cont_2 .switch > ul > li{
+    flex: 1; /* 부모요소의 사용가능한 공간을 균등하게 나누어 차지함 */
+    min-width: 0; /* 내부의 이미지나 글자 크리 때문에 li의 너비가 강제로 늘어나는 것을 방지 */
+    height: 58px;
+    background-color: #fff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* cont_3 */
+#cont_3{
+    width: 100%;
+    clear: both;
+    padding-top: 25px;
+}
+#cont_3 > .philosophy{
+    width: 100%;
+    height: 275px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 5;
+}
+/* cont_3 왼쪽 배경이미지 */
+#cont_3 .philosophy_img{
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(to right, transparent 60%, #fff5f8), url(../images/cont_3_bg.png) no-repeat center / cover;
+}
+#cont_3 .philosophy_text{
+    position: absolute;
+    top: 50%;
+    left: 31%;
+    transform: translateY(-50%);
+}
+#cont_3 .philosophy_text > span{
+    display: block;
+    color: #f82c7c;
+    font: 500 24px "Fredoka", sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+#cont_3 .philosophy_text > h2 > span{
+    font: bold 48px sans-serif;
+}
+#cont_3 .philosophy_text > h2 > span:last-child{
+    margin: -10px 0px 10px 0px;
+}
+
+#cont_3 .philosophy_text > h2 > span > em{
+    color: #f82c7c;
+}
+
+#cont_3 .philosophy_text > p{
+    font: bold 17px/1.4 sans-serif; 
+    color: #333;
+}
+
+#cont_3 .philosophy_text > h2 > span,
+#cont_3 .philosophy_text > p > span{
+    display: block;
+}
+
+
+#cont_3 .philosophy_point{
+    width: 27px;
+    padding-left: 20px;
+    position: absolute;
+    width: 25%;
+    top: 10%;
+    right: 0;
+    display: flex;
+    align-items: center;
+    border-left: 1px solid #f82c7c;
+}
+#cont_3 .philosophy_point > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 0;
+}
+#cont_3 .philosophy_point > ul > li{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#cont_3 .philosophy_point > ul > li > img{
+    width: 55px;
+    height: 50px;
+    object-fit: contain;
+}
+#cont_3 .philosophy_point > ul > li > span{
+    font: 600 21px sans-serif;
+    color: #333;
+    letter-spacing: -1px;
+}
+
+/* footer */
+#footer{
+    color: #fff;
+}
+#footer > .inner{
+    background-color: #f6a3bf;
+    padding: 15px;
+}
+#footer a{}
+
+/* footer_top */
+#footer .footer_top{
+    display: flex;
+    align-items: stretch; /* → 자식요소의 크기를 교차측 방향으로 늘려 부모 요소의 공간에 맞게 채워줌. */
+    padding-bottom: 20px;
+}
+#footer .footer_logo{
+    width: 25%;
+    padding: 0 20px;
+    border-right: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#footer .footer_logo > a{display: block;}
+#footer .footer_logo > a > img{
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* footer_menu */
+#footer .footer_menu{
+    width: 48%;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+#footer .footer_menu > ul{}
+#footer .footer_menu > ul > li{
+    font: 400 15px/1.4 sans-serif;
+    white-space: nowrap;
+}
+#footer .footer_menu > ul > li > a{
+    display: inline-block;
+    margin-bottom: 2px;
+}
+
+#footer .footer_tit{
+    font: 600 16px sans-serif;
+    margin-bottom: 15px;
+}
+
+#footer .sns_icon{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+#footer .sns_icon > a{
+    display: block;
+    transition: 0.3s;
+}
+#footer .sns_icon > a > img{
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+#footer .newletter{
+    width: 27%;
+    padding: 0 15px 0 25px;
+    border-left: 1px solid #fff;
+}
+#footer .newletter > span{
+    display: block;
+    font: 500 16px sans-serif;
+}
+#footer .newletter > p{
+    font: 400 12px/1.4 sans-serif;
+    margin: 3px 0 10px;
+}
+
+#footer .newsletter_input{
+    width: 100%;
+    height: 45px;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+}
+#footer .newsletter_input > input{
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: none;
+    color: #333;
+    font-size: 14px;
+}
+#footer .newsletter_input > input::placeholder{
+    color: #aaa;
+}
+
+#footer .newsletter_input > button{
+    border: none;
+    background: none;
+    color: #f82c7c;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* footer_bottom */
+#footer .footer_bottom{
+    border-top: 1px solid #fff;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#footer .footer_bottom > .terms{
+    display: flex;
+    align-items: center;
+}
+#footer .footer_bottom > .terms > a{
+    color: #fff;
+    font-size: 13px;
+    padding: 0 10px;
+}
+#footer .footer_bottom > .terms > a:first-child{
+    padding-left: 0;
+    border-right: 1px solid #fff;
+}
+#footer .footer_bottom > p{
+    font: 500 15px "Fredoka", sans-serif;
+}
+
+/* hover 효과 */
+#footer .footer_menu > ul > li > a:hover,
+#footer .footer_bottom > .terms > a:hover{
+    text-decoration: underline;
+}
+
+#footer .sns_icon > a:hover{
+    transform: translateY(-3px);
+}
+
+#footer .newsletter_input > button:hover{
+    color: #c71558;
+}

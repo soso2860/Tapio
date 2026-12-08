@@ -1,0 +1,84 @@
+@charset "utf-8";
+
+/* ==============================
+   반응형 화면
+============================== */
+
+@media (max-width: 900px){
+
+    #wrap{
+        margin: 0 auto;
+    }
+
+    #wrap .inner{
+        margin: 0 15px;
+    }
+
+    #cont_1{
+        flex-wrap: wrap;
+    }
+
+    #cont_1 > .custom_title{
+        flex-basis: 100%;
+        padding-left: 0;
+    }
+
+    #cont_1 .custom_title > h2{
+        font-size: clamp(26px, 5vw, 47px);
+        white-space: normal;
+    }
+
+    #cont_1 > .custom_option{
+        width: min(535px, 100%);
+    }
+
+    #header > .inner{
+        gap: 12px;
+    }
+
+    #header .logo{
+        width: 150px;
+    }
+
+    #header .nav > ul{
+        gap: 2px;
+        flex-wrap: wrap;
+    }
+
+    #header .nav > ul > li > a{
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    #cont_3{
+        flex-wrap: wrap;
+    }
+
+    #cont_3 > .custom_btn{
+        margin-left: auto;
+    }
+}
+
+/* 작은 화면에서는 옵션을 세로로 배치 */
+@media (max-width: 520px){
+    #header{
+        height: auto;
+    }
+    #header > .inner{
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+    #cont_1 > .custom_option{
+        flex-direction: column;
+    }
+    #cont_1 .change_type{
+        width: 100%;
+        padding: 8px 0 0;
+        border-left: 0;
+        border-top: 1px solid #efb4c9;
+    }
+    #cont_3 > .custom_btn{
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}
